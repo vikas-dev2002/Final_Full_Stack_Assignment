@@ -3,7 +3,8 @@
 A full-stack freelance marketplace application where clients can post jobs (Gigs) and freelancers can bid for them. Built with React + Node.js + MongoDB, featuring real-time notifications with Socket.io.
 
 ## 🌐 Live Demo (Deployed)
-
+🔗 **Demo video (LOOM)**
+https://www.loom.com/share/0a7a9a6ed30b4a25b1ee3e9f0e78f335
 🔗 **Frontend (Netlify)**  
 https://ephemeral-cucurucho-2d5975.netlify.app/
 
